@@ -1,4 +1,4 @@
-Welcome to the WBA wiki!
+Welcome to the World Brand Association(WBA) wiki!
 <br>
 <br>****World Brand Association
 <br>世界品牌协会****
